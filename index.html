@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>NAVBAR</title>
+	<style type="text/css">
+/*	CSS RESET	*/
+
+		*{
+			margin: 0;
+
+		}
+		html
+		{
+			scroll-behavior: smooth;
+		}
+
+		body
+		{
+			margin: 0px;
+			padding: 0px;
+		}
+		iframe
+		{
+			width: 100%;
+			height: 100%;
+		}
+		.nav
+		{
+			width: 100%;
+			height: 50px;
+			background-color: #080616;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			position: sticky;
+			top: 0px;
+			z-index: 1000;
+		}
+
+		.nav .logo
+		{
+
+            display: inline-block;
+			font-size: 30px;
+		    color: #ffffff;
+		    font-family: comic sans ms;
+		    margin-left: 20px;
+
+		}
+
+		.nav ul
+		{
+			display: flex;
+		}
+
+		.nav ul li
+		{
+			list-style: none;
+			display: inline-block;
+		}
+
+		.nav ul li a
+		{
+			text-decoration: none;
+			color: #FF9808;
+			font-size: 20px;
+			padding: 7px 20px;
+			font-weight: bold;
+			font-family: monospace;
+			border-radius: 7px;
+		}
+		.nav ul li a:hover
+		{
+			color: white;
+			background: #FF9808;
+			transition: 0s;
+		}
+
+		.nav .searchbar
+		{
+			padding-right: 10px;
+		}
+
+		.nav .searchbar input
+		{
+			width: 200px;
+			height: 30px;
+			border-radius: 6px;
+			border: 2px solid white;
+			background: transparent;
+			color: white;
+		}
+
+		.nav .searchbar input:hover
+		{
+			background: #859997;
+			transition: 1s;
+			
+		}
+
+		.nav .searchbar button
+		{
+			height: 30px;
+			border-radius: 4px;
+			border: 1px solid #0d6efd;
+			color: #0d6efd;
+			background: transparent;
+		}
+
+		.nav .searchbar button:hover
+		{
+			background: #0d6efd;
+			color: white;
+			cursor: pointer;
+		}
+		.hero-title
+		{
+			font-size: 100px;
+			font-weight: 600;
+			padding-top: 250px;
+			padding-left: 90px;
+			color: #ffffff;
+		}
+		.hero-title span 
+		{
+			display: block;
+			color: gold;
+			font-style: italic;
+		}
+		.hero-subtitle
+		{
+			color: #ffffff;
+			font-size: 30px;
+			padding-left: 90px;
+
+		}
+		.box
+		{
+			width: 38%;
+			height: 570px;
+			background-image: url(https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&w=1000&q=85);
+			background-repeat: no-repeat;
+			background-size: cover;
+			background-position: center;
+			border-radius: 50px;
+			position: absolute;
+			top: 90px;
+			right: 30px;
+
+		}
+
+
+
+		#home
+		{
+			width: 100%;
+			height: 650px;
+			background: #968900;
+			background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(https://plus.unsplash.com/premium_photo-1661883237884-263e8de8869b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3Ds);
+			background-repeat: no-repeat;
+			background-size: cover;
+			background-position: center;
+			opacity: 0.8;
+
+		}
+
+		#menu
+		{
+			width: 100%;
+			height: 650px;
+			background: #234564;	
+		}
+		#reserve
+		{
+			width: 100%;
+			height: 650px;
+			background: #080616;
+			position: relative;
+		}
+		.reserve-title
+		{
+			font-size: 80px;
+			font-weight: 500;
+			padding-top: 30px;
+			padding-left: 90px;
+			color: #ffffff;
+		}
+		.reserve-title span 
+		{
+			display: block;
+			color: gold;
+			font-style: italic;
+		}
+		.reserve-subtitle
+		{
+			color: #ffffff;
+			font-size: 20px;
+			padding-top: 20px;
+			padding-left: 90px;
+
+		}
+		#reserve ul 
+		{
+			color: #ffffff;
+			font-size: 20px;
+			padding-left: 120px;
+		}
+		#reserve .box1
+		{
+			width: 38%;
+			height: 570px;
+			background-color: transparent;
+			border: 5px solid #FF9808;
+			border-radius: 50px;
+			position: absolute;
+			top: 30px;
+            right: 90px;		
+		}
+		#reserve .box2
+		{
+			padding-top: 20px;
+			padding-left: 15px;
+			display: flex;
+			gap: 20px;
+			justify-content: space-between;
+			position: absolute;
+			top: 20px;
+			left: 20px;
+
+
+		}
+		#reserve  .box2 input
+		{
+			width: 150px;
+			height: 30px;
+			border-radius: 20px;
+			align-items: center;
+		}
+		#reserve .box2 select 
+		{
+            width: 100px;
+			height: 30px;
+			border-radius: 20px;
+			margin-top: 3px;
+		}
+		#reserve .box3
+		{
+			padding-top: 20px;
+			padding-left: 15px;
+			display: flex;
+			flex-direction: column;
+			gap: 20px;
+			justify-content: space-between;
+			position: absolute;
+			top: 80px;
+			left: 20px;
+		}
+		#reserve .box3 input
+		{
+			width: 400px;
+			height: 40px;
+			border-radius: 20px;
+			padding-left: 20px;
+			
+		}
+		#reserve .box3 textarea
+		{
+			border-radius: 20px;
+			padding-left: 20px;
+			padding-top: 10px;
+		}
+		#reserve .box3 .submit
+		{
+			height: 50px;
+			border-radius: 10px;
+			color: #ffffff;
+			background: #FF9808;
+
+		}
+		
+			
+        
+
+		#contact
+		{
+			width: 100%;
+			height: 650px;
+			background: #553236;
+		}
+
+
+	</style>
+</head>
+<body>
+<div class="nav">
+	
+	<div class="logo">ORIENTAL SPICE</div>
+
+	<ul>
+		<li><a href="#home">HOME</a></li>
+		<li><a href="#menu">MENU</a></li>
+		<li><a href="#reserve">RESERVE TABLE</a></li>
+		<li><a href="#contact">CONTACT</a></li>
+	</ul>
+
+	<div class="searchbar">
+		<input type="search" name="search" placeholder="Search........">
+		<button>SEARCH</button>
+	</div>
+
+</div>
+
+
+<section id="home">
+	<h1 class="hero-title">Taste The <span>Luxury</span></h1>
+	<p class="hero-subtitle">
+		Experience world-class cuisine crafted with passion,<br> elegance, and unforgettable flavour in every bite.
+	</p>
+    <div class="box"></div>
+
+</section> <br>
+
+<section id="menu">
+	<iframe src="https://u30050097.ct.sendgrid.net/ls/click?upn=u001.Eo9tD3rlNsRSQLrJFpRks5ir-2B2CBnvXKsD6fijZn1xy46i-2BfsfhCo9pcO26fOS31PGzM18rywAyujsnaetX8Whv-2Bm2Q4NFBzx88-2BAbhpERGQrBIQjHboNxtih3-2Fo4UL4dSiWWzBs4RdEe-2FKoS3z8-2FcTUK9VhSeNNP6huV2XmSCrnghQSVlzmhM2hUQx6Y7hsAsF1woTsB3L80sPhUsyK-2B0XyOp50HNeqJd-2BXgxFMafA-3DlO1t_3xxFL6J5O3-2F10W-2BV9mge-2FCi2YuMw9P-2BgqioxyRse3761ep3xHHS6CAIHCKo7eH90D4xuK9NESz5loVbTOshZgXh6mPX-2BUGKtb2Ft4addjY4iL9rmOc4fH3rJxCBeGbTybeg-2FUyeV8U6yj1rMhvHhmIM7VI51DNPJViDsLflRK07vk3j60A36ugmNLeMBMoLdbrsp1sO61XtjhgG8ZhPQNQ-3D-3D"></iframe>
+</section> <br>
+
+<section id="reserve">
+	<h1 class="reserve-title">Reserve Your <span>Luxury Table</span></h1>
+	<p class="reserve-subtitle">
+		Experience a world of culinary artistry, refined ambience ,<br>and unforgettable flavours crafted by our master chefs.
+	</p><br><br>
+	<ul type="circle">
+		<li>Priority Chef 's Table Access</li><br><br>
+		<li>Exclusive Seasonal Menu</li><br><br>
+		<li>Luxury Private Dining Experience</li><br><br>
+	</ul>
+	<div class="box1">
+		<form method="post">
+		<div class="box2">
+			<input type="date">
+			<input type="time" name="time">
+			<select>
+				<option>2 Guests</option>
+				<option>4 Guests</option>
+				<option>6 Guests</option>
+				<option>8 Guests</option>
+			</select>
+        </div>
+        <div class="box3">
+        <input type="text" name="name" placeholder="Your Name">
+        <input type="email" name="email" placeholder="Your Email">
+        <textarea rows="5" placeholder="Special Requirements or Dietary Requirements...." ></textarea>
+        <button class="submit">RESERVE NOW</button>
+	</div>
+</form>
+</div>
+</section> <br>
+
+<section id="contact"></section>
+</body>
+</html>
